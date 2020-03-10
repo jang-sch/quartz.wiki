@@ -4,11 +4,11 @@ QUARTZ TIMELINE for GET OFF MY LAWN
 (3350 Project)
 
 #### Week 6:
-    -Research OpenGL basics
-    -Select framework
-    -Re-asses division of labor
-    - [ ] **ASK prof. about AI and how to implement "chasing"
-    - [ ] **Set up GitHub
+    - Research OpenGL basics
+    - Select framework
+    - Re-asses division of labor
+    - [ ] ASK prof. about AI and how to implement "chasing"
+    - [ ] Set up GitHub
 #### Week 7:
     - Design and create:
         - concept for level/maze
