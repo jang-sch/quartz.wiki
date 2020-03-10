@@ -7,8 +7,8 @@ QUARTZ TIMELINE for GET OFF MY LAWN
     -Research OpenGL basics
     -Select framework
     -Re-asses division of labor
-    - [x] **ASK prof. about AI and how to implement "chasing"
-    - [x] **Set up GitHub
+    - [ ] **ASK prof. about AI and how to implement "chasing"
+    - [ ] **Set up GitHub
 #### Week 7:
     - Design and create:
         - concept for level/maze
