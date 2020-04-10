@@ -14,8 +14,8 @@ Items:
 * https://henrysoftware.itch.io/pixel-food
 
 Map:
-
-* https://opengameart.org/content/tile2map
+* https://alexs-assets.itch.io/16x16-outdoors-tileset
+* https://opengameart.org/content/tile2map (not used)
 
 Effects:
 
