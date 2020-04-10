@@ -1,3 +1,5 @@
 # Welcome to the quartz wiki!
-## Some of our art resources on the Art Sources page.
-## Timeline page can be viewed and accessed from the sidebar.
+#### Pages are on the sidebar -->
+
+Art Sources - where we got our game art from.
+Timeline - Has our projected timeline.
