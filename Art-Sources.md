@@ -3,19 +3,23 @@ our art for our game, or our inspiration for art for our game. The sites all
 welcome usage of art as long as the artist is credited properly.
 
 General:
-https://craftpix.net/freebies/
 
-https://itch.io/game-assets/free
+* https://craftpix.net/freebies/
+* https://itch.io/game-assets/free
 ​
 
 Items:
-https://henrysoftware.itch.io/pixel-food
+
+* https://kyrise.itch.io/kyrises-free-16x16-rpg-icon-pack (this one has 16x16, 32x32, 48x48 resolution sprites)
+* https://henrysoftware.itch.io/pixel-food
 
 Map:
-https://opengameart.org/content/tile2map
+
+* https://opengameart.org/content/tile2map
 
 Effects:
-https://kvsr.itch.io/explosion
+
+* https://kvsr.itch.io/explosion
 
 More on paper notes.
 
