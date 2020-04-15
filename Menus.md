@@ -1,4 +1,3 @@
-# Menu Concepts
 
 ## Main Menu:
 ### GET OFF MY LAWN!!
