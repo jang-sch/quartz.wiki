@@ -1,7 +1,10 @@
 # Menu Concepts
 
 ## Main Menu:
+### GET OFF MY LAWN!!
+##### Press "enter" to start.
 
+***
 
 ## Credits:
 ### Created by: 
@@ -10,10 +13,14 @@
 ##### DC
 ##### NL
 ##### JG
-### Maps and Art by and with permission from:
+### Map Design by: 
 ##### DC
+### Art by and with permission from:
+##### artist names from sources
 ##### artist names from sources
 
+
+***
 
 
 ## GAME OVER!!!
