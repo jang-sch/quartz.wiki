@@ -3,4 +3,6 @@
 
 Art Sources - where we got our game art from.
 
+Menus - our menu screen ideas
+
 Timeline - Has our projected timeline.
