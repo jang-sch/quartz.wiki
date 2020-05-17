@@ -1,8 +1,8 @@
 # Welcome to the quartz wiki!
 #### Pages are on the sidebar -->
 
-Art Sources - where we got our game art from.
+* Possible Art Sources - where we got our game art from.
 
-Menus - our menu screen ideas
+* Menus - our menu screen ideas
 
-Timeline - Has our projected timeline.
+* Timeline - Has our projected timeline.
